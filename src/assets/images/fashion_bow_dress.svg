@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600" fill="none">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="45%" r="65%">
+      <stop offset="0%" stop-color="#FCF9F8"/>
+      <stop offset="100%" stop-color="#EFE9EA"/>
+    </radialGradient>
+    <linearGradient id="roseDress" x1="160" y1="130" x2="440" y2="500" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#B68494"/>
+      <stop offset="45%" stop-color="#9A6677"/>
+      <stop offset="100%" stop-color="#835263"/>
+    </linearGradient>
+    <linearGradient id="puff" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#C99BAA"/>
+      <stop offset="100%" stop-color="#925F70"/>
+    </linearGradient>
+    <filter id="shadow" x="-15%" y="-10%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="18" stdDeviation="20" flood-color="#5B3642" flood-opacity="0.16"/>
+    </filter>
+  </defs>
+  <rect width="600" height="600" fill="url(#bg)"/>
+  <g filter="url(#shadow)">
+    <!-- Puff Sleeves -->
+    <ellipse cx="182" cy="184" rx="46" ry="52" transform="rotate(-18 182 184)" fill="url(#puff)"/>
+    <ellipse cx="418" cy="184" rx="46" ry="52" transform="rotate(18 418 184)" fill="url(#puff)"/>
+    <!-- Fitted Babydoll Bodice -->
+    <path d="M214 148 C252 178 348 178 386 148 L362 276 H238 Z" fill="url(#roseDress)"/>
+    <!-- Sweetheart Trim -->
+    <path d="M214 148 C252 180 348 180 386 148" stroke="#F8EEF1" stroke-width="3"/>
+    <!-- Satin Waist Bow -->
+    <path d="M294 276 C268 258 256 276 286 284 Z" fill="#F6EBEE"/>
+    <path d="M306 276 C332 258 344 276 314 284 Z" fill="#F6EBEE"/>
+    <path d="M295 282 L278 336" stroke="#F6EBEE" stroke-width="7" stroke-linecap="round"/>
+    <path d="M305 282 L322 336" stroke="#F6EBEE" stroke-width="7" stroke-linecap="round"/>
+    <circle cx="300" cy="279" r="7" fill="#EBD7DD"/>
+    <!-- Flared Mini Skirt -->
+    <path d="M238 276 H362 L448 486 C356 510 244 510 152 486 Z" fill="url(#roseDress)"/>
+    <!-- Soft Skirt Folds -->
+    <path d="M268 282 L222 496" stroke="#6E4150" stroke-width="2" stroke-opacity="0.35"/>
+    <path d="M300 284 L300 503" stroke="#E4C1CB" stroke-width="2.5" stroke-opacity="0.35"/>
+    <path d="M332 282 L378 496" stroke="#6E4150" stroke-width="2" stroke-opacity="0.35"/>
+    <!-- Delicate Ruffle Hem -->
+    <path d="M156 476 C248 500 352 500 444 476" stroke="#F8EEF1" stroke-width="2" stroke-dasharray="6 5" stroke-opacity="0.65"/>
+  </g>
+</svg>

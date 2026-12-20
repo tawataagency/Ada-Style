@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600" fill="none">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="45%" r="65%">
+      <stop offset="0%" stop-color="#FCF9F8"/>
+      <stop offset="100%" stop-color="#EFEAE8"/>
+    </radialGradient>
+    <linearGradient id="silk" x1="180" y1="150" x2="430" y2="470" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F6EAE7"/>
+      <stop offset="40%" stop-color="#E3C7C1"/>
+      <stop offset="75%" stop-color="#D1ABA6"/>
+      <stop offset="100%" stop-color="#EBD4CE"/>
+    </linearGradient>
+    <linearGradient id="highlight" x1="250" y1="190" x2="360" y2="460" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="shadow" x="-15%" y="-10%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="18" stdDeviation="20" flood-color="#5B3F46" flood-opacity="0.14"/>
+    </filter>
+  </defs>
+  <rect width="600" height="600" fill="url(#bg)"/>
+  <!-- Subtle hanger curve -->
+  <path d="M300 94 C300 76 318 68 320 82 C322 93 308 100 300 106" stroke="#B6987C" stroke-width="4" stroke-linecap="round"/>
+  <path d="M214 148 L300 106 L386 148" stroke="#B6987C" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <g filter="url(#shadow)">
+    <!-- Spaghetti Straps -->
+    <path d="M220 148 L220 206" stroke="#C59892" stroke-width="5" stroke-linecap="round"/>
+    <path d="M380 148 L380 206" stroke="#C59892" stroke-width="5" stroke-linecap="round"/>
+    <!-- Satin Cowl Neck Camisole -->
+    <path d="M218 202 C258 242 342 242 382 202 L404 388 C410 426 420 452 426 472 C352 486 248 486 174 472 C180 452 190 426 196 388 Z" fill="url(#silk)"/>
+    <!-- Cowl Drape Lines -->
+    <path d="M222 206 C262 262 338 262 378 206" stroke="#B78984" stroke-width="2" stroke-opacity="0.55"/>
+    <path d="M234 228 C272 282 328 282 366 228" stroke="#FFFFFF" stroke-width="3" stroke-opacity="0.6"/>
+    <path d="M250 255 C284 298 316 298 350 255" stroke="#B78984" stroke-width="1.5" stroke-opacity="0.4"/>
+    <!-- Silky Sheen Highlight -->
+    <path d="M258 250 L292 250 L282 475 L234 474 Z" fill="url(#highlight)"/>
+    <path d="M336 248 L362 246 L392 472 L360 474 Z" fill="url(#highlight)" opacity="0.6"/>
+    <!-- Delicate Lace Trim at Neckline -->
+    <path d="M220 202 C260 240 340 240 380 202" stroke="#FAF6F5" stroke-width="3" stroke-dasharray="4 4"/>
+    <!-- Soft Bottom Hem Stitch -->
+    <path d="M180 462 C250 476 350 476 420 462" stroke="#A87A75" stroke-width="1.2" stroke-opacity="0.45"/>
+  </g>
+</svg>

@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600" fill="none">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="45%" r="65%">
+      <stop offset="0%" stop-color="#FCFAFA"/>
+      <stop offset="100%" stop-color="#EFEBE9"/>
+    </radialGradient>
+    <pattern id="stripe" width="16" height="16" patternUnits="userSpaceOnUse">
+      <rect width="16" height="16" fill="#F9F7F6"/>
+      <rect width="4" height="16" fill="#9EB0B8" fill-opacity="0.42"/>
+    </pattern>
+    <linearGradient id="shade" x1="120" y1="140" x2="480" y2="490" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.25"/>
+      <stop offset="55%" stop-color="#6B7D85" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#58676E" stop-opacity="0.16"/>
+    </linearGradient>
+    <filter id="shadow" x="-15%" y="-10%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="18" stdDeviation="20" flood-color="#3E4B52" flood-opacity="0.13"/>
+    </filter>
+  </defs>
+  <rect width="600" height="600" fill="url(#bg)"/>
+  <g filter="url(#shadow)">
+    <!-- Sleeves -->
+    <path d="M196 144 L112 222 L100 412 L154 416 L188 266 Z" fill="url(#stripe)"/>
+    <path d="M404 144 L488 222 L500 412 L446 416 L412 266 Z" fill="url(#stripe)"/>
+    <!-- Cuffs -->
+    <rect x="98" y="408" width="58" height="32" rx="4" fill="#F6F4F3" stroke="#C8D2D6" stroke-width="1.5"/>
+    <rect x="444" y="408" width="58" height="32" rx="4" fill="#F6F4F3" stroke="#C8D2D6" stroke-width="1.5"/>
+    <!-- Body -->
+    <path d="M238 118 L194 142 L182 478 C222 496 378 496 418 478 L406 142 L362 118 Z" fill="url(#stripe)"/>
+    <path d="M238 118 L194 142 L182 478 C222 496 378 496 418 478 L406 142 L362 118 Z" fill="url(#shade)"/>
+    <!-- Collar & Neckline -->
+    <path d="M242 118 C264 148 336 148 358 118 L340 100 C322 116 278 116 260 100 Z" fill="#DDE4E7"/>
+    <path d="M240 118 L286 174 L300 148 Z" fill="#FAF8F7" stroke="#BAC7CD" stroke-width="1.5"/>
+    <path d="M360 118 L314 174 L300 148 Z" fill="#FAF8F7" stroke="#BAC7CD" stroke-width="1.5"/>
+    <!-- Front Placket -->
+    <rect x="290" y="150" width="20" height="338" fill="#FAF8F7" stroke="#CED6DA" stroke-width="1"/>
+    <!-- Pearl Buttons -->
+    <circle cx="300" cy="186" r="4.5" fill="#FFFFFF" stroke="#B6BFC4" stroke-width="1.2"/>
+    <circle cx="300" cy="236" r="4.5" fill="#FFFFFF" stroke="#B6BFC4" stroke-width="1.2"/>
+    <circle cx="300" cy="286" r="4.5" fill="#FFFFFF" stroke="#B6BFC4" stroke-width="1.2"/>
+    <circle cx="300" cy="336" r="4.5" fill="#FFFFFF" stroke="#B6BFC4" stroke-width="1.2"/>
+    <circle cx="300" cy="386" r="4.5" fill="#FFFFFF" stroke="#B6BFC4" stroke-width="1.2"/>
+    <circle cx="300" cy="436" r="4.5" fill="#FFFFFF" stroke="#B6BFC4" stroke-width="1.2"/>
+    <!-- Chest Pocket -->
+    <path d="M332 232 H382 V284 C382 292 372 298 357 298 C342 298 332 292 332 284 Z" fill="url(#stripe)" stroke="#B7C4CA" stroke-width="1.4"/>
+    <path d="M332 246 H382" stroke="#B7C4CA" stroke-width="1.2"/>
+  </g>
+</svg>
